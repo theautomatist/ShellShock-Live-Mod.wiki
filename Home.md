@@ -8,7 +8,7 @@
 ## 3. run the digital ruler as admin
 ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/how2start/run%20digital%20ruler.PNG?raw=true)
 
-## 4. now you are able to see the address of the hook
+## 4. now you can see the address of the hook
 ![](https://raw.githubusercontent.com/CarlKuhligk/ShellShockLiveRuler/main/how2start/successfully%20started.PNG)
 
 ## 5. press fire 
