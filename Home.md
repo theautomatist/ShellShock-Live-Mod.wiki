@@ -9,7 +9,7 @@
 ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/how2start/run%20digital%20ruler.PNG?raw=true)
 
 ## 4. now you are able to see the addresses of the hook
-https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/how2start/successfully%20started.PNG?raw=true
+![](https://raw.githubusercontent.com/CarlKuhligk/ShellShockLiveRuler/main/how2start/successfully%20started.PNG)
 
 ## 5. press fire 
 ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/how2start/first%20shoot.PNG?raw=true)
