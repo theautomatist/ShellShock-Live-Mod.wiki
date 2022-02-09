@@ -17,7 +17,7 @@
 ## 6. overlay gets active and the console shows the current weapon
 ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/how2start/console%20in%20battle%20mode.PNG?raw=true)
 
-## 7. now you can leav firing mode to join multiplayer or singleplayer
+## 7. now you can leave firing mode to join multiplayer or 
 
 dont forget, this ruler is not 100% stable, if it crashes, start @ step 1
 
