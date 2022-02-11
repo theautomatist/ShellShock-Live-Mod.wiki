@@ -8,7 +8,7 @@ This Project shows some techniques to access some game variabels.
 Its not possible to find static pointers to the players object. Therefore other methods are needed to finde the right memory.
 The following steps are implemented:
 
-# 1. Patternscan for a specific function/methode
+# 1. Patternscan
 > This function/methode is called every time the game updates the players object.
 > The address of each player object is handled in it.
 > This function is dynamicly generated. If the game is lunched, this function/methode is not present.
