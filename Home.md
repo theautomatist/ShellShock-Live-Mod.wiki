@@ -8,12 +8,16 @@ This Project shows some techniques to access some game variabels.
 Its not possible to find static pointers to the players object. Therefore other methods are needed to finde the right memory.
 The following steps are implemented:
 
+***
+
 # 1. Patternscan
 > This function/methode is called every time the game updates the players object.
 > The address of each player object is handled in it.
 > This function is dynamicly generated. If the game is lunched, this function/methode is not present.
 > To generate it, its nesessary to start the firing mode or an other mode.
 > The pattern `{ 0x30, 0x9A8, 0x00, 0x1C, 0x04, 0x188 };`
+
+***
 
 # 2. Codeinjection
 > To extract thoes player addresses, a very simple code is injected.
@@ -44,7 +48,11 @@ The following steps are implemented:
 		// total amout of bytes needes = 92
 	};`
 
+***
+
 # 3. Read the extracted addresses
 
 Now its possible to read all nesessary values to calculate the projectiles.
 ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/01%20-%20Screenshoot.PNG?raw=true)
+![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/02%20-%20Screenshoot.PNG?raw=true)
+![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/03%20-%20Screenshoot.PNG?raw=true)
