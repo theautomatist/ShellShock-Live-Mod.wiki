@@ -1,5 +1,3 @@
-### How to start the ruler?
-
 ## 1. run shellshock live in window mode
 
 ## 2. start firing mode
