@@ -54,5 +54,5 @@ The following steps are implemented:
 
 Now its possible to read all nesessary values to calculate the projectiles.
 ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/02%20-%20Screenshoot.PNG?raw=true)
-![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/01%20-%20Screenshoot.PNG?raw=true)
+![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/03%20-%20Screenshoot.PNG?raw=true)
 
