@@ -22,7 +22,8 @@ The following steps are implemented:
 # 2. Codeinjection
 > To extract thoes player addresses, a very simple code is injected.
 > ![](https://github.com/CarlKuhligk/ShellShockLiveRuler/blob/main/Overview%20of%20injected%20code%20for%20extrating%20TankMC%20addresses.png?raw=true)
-> ```C++
+
+```
 // Code to Inject Size 55 Bytes
 	BYTE EAX_ExtractionCode[] = {
 		0x53,                                       //1  save ebx on stack
